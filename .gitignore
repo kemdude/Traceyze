@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+.pytest_tmp_report/
+.pytest_tmp_timeline/
+.test_cli_data/
+.test_parser_data/
+*.egg-info/
+.venv/
+storage/cases/

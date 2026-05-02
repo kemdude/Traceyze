@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceyze"
+version = "0.1.0"
+description = "Traceyze: CLI-first disk image network forensics powered by Sleuth Kit."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "regipy",
+  "fastapi>=0.115.0,<1.0.0",
+  "uvicorn[standard]>=0.30.0,<1.0.0",
+  "pydantic>=2.8.0,<3.0.0",
+  "python-multipart>=0.0.9,<1.0.0",
+]
+
+[project.scripts]
+tez = "app.cli:main"
+traceyze = "app.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
